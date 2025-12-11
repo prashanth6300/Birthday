@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday🐷, Bestie! 🎉</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      text-align: center;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    h1 {
+      font-size: 3em;
+      margin-top: 30px;
+      animation: glow 2s ease-in-out infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #ff6ec4, 0 0 20px #ff6ec4; }
+      to { text-shadow: 0 0 20px #ff9a9e, 0 0 30px #fad0c4; }
+    }
+
+    /* Memory Timeline */
+    .timeline {
+      margin-top: 30px;
+      text-align: left;
+      width: 80%;
+      margin-left: auto;
+      margin-right: auto;
+      background: rgba(255,255,255,0.15);
+      padding: 20px;
+      border-radius: 20px;
+      backdrop-filter: blur(5px);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    }
+
+    .timeline-item {
+      font-size: 1.3em;
+      margin: 15px 0;
+      padding-left: 10px;
+    }
+
+    /* Floating Hearts */
+    .heart {
+      position: fixed;
+      bottom: -10px;
+      color: #ffdde1;
+      font-size: 20px;
+      animation: floatUp 5s linear infinite;
+      opacity: 0.8;
+    }
+
+    @keyframes floatUp {
+      0% { transform: translateY(0) scale(1); opacity: 1; }
+      100% { transform: translateY(-800px) scale(1.8); opacity: 0; }
+    }
+
+    .surprise-btn {
+      margin-top: 30px;
+      padding: 15px 30px;
+      font-size: 1.2em;
+      background: #fff;
+      color: #ff4081;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .hidden-message {
+      display: none;
+      font-size: 1.4em;
+      margin-top: 30px;
+      background: rgba(0, 0, 0, 0.3);
+      padding: 20px;
+      border-radius: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🎂 Happy Birthday, Kushuluuuu! 🎉</h1>
+
+  <p style="font-size: 1.3em; padding: 0 15px;">
+    Wishing you endless joy, laughter, and love today and always. You're one of the most amazing souls I've ever known. 💖
+  </p>
+
+  <p style="font-size: 1.2em; padding: 0 15px; margin-top: 10px; font-style: italic;">
+    “We’ve shared secrets, tears, and tons of laughter. Let’s make more memories today. Happy Birthday Pandhiiii🐷!, Happy Birthday ra Buntyyyy🐻!”
+  </p>
+
+  <!-- Memory Timeline -->
+  <div class="timeline">
+    <div class="timeline-item">🌟 First day we became friends</div>
+    <div class="timeline-item">😂 Funniest fight we ever had</div>
+    <div class="timeline-item">😡 Dumbest argument that didn’t matter</div>
+    <div class="timeline-item">🤝 Best unforgettable moment</div>
+    <div class="timeline-item">💖 A friendship that never fades</div>
+  </div>
+
+  <button class="surprise-btn" onclick="showSurprise()">Click for Surprise 🎁</button>
+
+  <div id="message" class="hidden-message">
+    You light up the lives of everyone around you. Keep smiling, keep shining! 🌟<br><br>
+    Lots of love,<br>
+    Prashanthhhh 💙
+  </div>
+
+  <script>
+    function showSurprise() {
+      document.getElementById("message").style.display = "block";
+    }
+
+    // Floating hearts script
+    setInterval(() => {
+      const heart = document.createElement("div");
+      heart.classList.add("heart");
+      heart.innerHTML = "❤️";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.fontSize = Math.random() * 20 + 20 + "px";
+      heart.style.animationDuration = (Math.random() * 3 + 3) + "s";
+      document.body.appendChild(heart);
+
+      setTimeout(() => heart.remove(), 5000);
+    }, 400);
+  </script>
+
+</body>
+</html>
